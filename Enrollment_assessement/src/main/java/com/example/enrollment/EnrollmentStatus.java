@@ -1,0 +1,15 @@
+package com.example.enrollment;
+
+public enum EnrollmentStatus {
+    ENROLLED,
+    WAITLISTED,
+    ALREADY_ENROLLED,
+    ALREADY_WAITLISTED,
+    PREREQUISITE_NOT_MET,
+    LEARNER_NOT_FOUND,
+    INVALID_REQUEST,
+    DROPPED,
+    DROPPED_AND_PROMOTED,
+    NOT_ENROLLED
+}
+
